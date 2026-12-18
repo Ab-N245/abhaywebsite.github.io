@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Portfolio</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Arial, sans-serif;
+  background: #0d1020;
+  color: #f5f5fa;
+  line-height: 1.7;
+}
+nav {
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #292d42;
+}
+.logo { color: #a78bfa; font-size: 23px; font-weight: bold; }
+nav a, .btn { color: white; text-decoration: none; margin-left: 18px; }
+.hero {
+  padding: 100px 8%;
+  min-height: 440px;
+  background: radial-gradient(ellipse at top right, #35245f, #0d1020 65%);
+}
+.hero h1 { font-size: clamp(38px, 7vw, 65px); line-height: 1.15; margin: 18px 0; }
+.hero h1 span { color: #a78bfa; }
+.hero p { max-width: 560px; color: #b8b8ca; margin-bottom: 28px; }
+.btn {
+  display: inline-block;
+  background: #7955db;
+  padding: 12px 22px;
+  border-radius: 8px;
+  margin: 5px 8px 5px 0;
+}
+section { padding: 65px 8%; }
+h2 { font-size: 30px; margin-bottom: 22px; }
+.muted { color: #b8b8ca; }
+.skills, .projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 16px;
+}
+.card {
+  background: #191d31;
+  border: 1px solid #30344b;
+  border-radius: 12px;
+  padding: 22px;
+}
+.card h3 { color: #c4b5fd; margin-bottom: 10px; }
+footer {
+  padding: 28px 8%;
+  text-align: center;
+  border-top: 1px solid #292d42;
+  color: #aaa;
+}
+a:hover { opacity: .8; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">MY PORTFOLIO.</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <p>HELLO, WELCOME TO MY PORTFOLIO</p>
+  <h1>Hi, I'm <span>Abhay</span>.<br>
+  I'm a Future Professional.</h1>
+  <p>
+    I'm passionate about learning, creating and solving problems.
+    Welcome to my personal portfolio where I share my journey and work.
+  </p>
+  <a class="btn" href="#projects">Explore My Work</a>
+  <a class="btn" href="#contact">Contact Me</a>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p class="muted">
+    Hello! I'm Your Name. I'm interested in technology,
+    creativity and continuous learning. I'm always excited
+    to explore new opportunities and develop my skills.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>My Skills</h2>
+  <div class="skills">
+    <div class="card"><h3>Communication</h3><p class="muted">Expressing ideas clearly.</p></div>
+    <div class="card"><h3>Creativity</h3><p class="muted">Thinking of new ideas.</p></div>
+    <div class="card"><h3>Problem Solving</h3><p class="muted">Finding practical solutions.</p></div>
+    <div class="card"><h3>Teamwork</h3><p class="muted">Working and learning together.</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>Project One</h3>
+      <p class="muted">zip.</p>
+    </div>
+    <div class="card">
+      <h3>Project Two</h3>
+      <p class="muted">zip2.</p>
+    </div>
+    <div class="card">
+      <h3>Project Three</h3>
+      <p class="muted">zip3</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Let's Connect!</h2>
+  <p class="muted">I'd love to connect and explore new opportunities.</p>
+  <a class="btn" href="mailto:your@email.com">yabha2018@gmail.com</a>
+</section>
+
+<footer>
+  <p>© 2026 Abhay . Built with passion.</p>
+</footer>
+
+</body>
+</html>
